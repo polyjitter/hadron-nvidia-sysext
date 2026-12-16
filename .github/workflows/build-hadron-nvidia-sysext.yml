@@ -1,6 +1,8 @@
 name: Build Hadron NVIDIA sysext
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       hadron_version:
@@ -11,6 +13,10 @@ on:
         description: NVIDIA open-gpu-kernel-modules version
         default: '620.85.02'
         required: true
+
+env:
+  HADRON_VERSION: ${{ inputs.hadron_version || 'v0.6.3' }}
+  NVIDIA_VERSION: ${{ inputs.nvidia_version || '620.85.02' }}
 
 jobs:
   build:
