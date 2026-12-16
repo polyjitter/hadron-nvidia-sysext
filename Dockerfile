@@ -1,5 +1,5 @@
 # NVIDIA driver as a Hadron sysext (x86_64 discrete GPU)
-# HADRON_VERSION must match the release the GPU node runs.
+ARG HADRON_VERSION
 
 # ---- Kernel modules ----
 FROM ghcr.io/kairos-io/hadron-toolchain:${HADRON_VERSION} AS modules-builder
