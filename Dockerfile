@@ -1,10 +1,5 @@
 # NVIDIA driver as a Hadron sysext (x86_64 discrete GPU)
 # HADRON_VERSION must match the release the GPU node runs.
-ARG HADRON_VERSION=v0.6.3
-ARG NVIDIA_VERSION=620.85.02
-ARG JOBS=4
-ARG TARGETARCH=amd64
-ARG KERNEL_ARCH=x86_64
 
 # ---- Kernel modules ----
 FROM ghcr.io/kairos-io/hadron-toolchain:${HADRON_VERSION} AS modules-builder
