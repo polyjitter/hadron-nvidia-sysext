@@ -11,12 +11,12 @@ on:
         required: true
       nvidia_version:
         description: NVIDIA open-gpu-kernel-modules version
-        default: '620.85.02'
+        default: '620.70.10'
         required: true
 
 env:
   HADRON_VERSION: ${{ inputs.hadron_version || 'v0.6.3' }}
-  NVIDIA_VERSION: ${{ inputs.nvidia_version || '620.85.02' }}
+  NVIDIA_VERSION: ${{ inputs.nvidia_version || '620.70.10' }}
 
 jobs:
   build:
