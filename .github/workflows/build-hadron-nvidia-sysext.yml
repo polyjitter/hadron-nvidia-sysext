@@ -46,8 +46,8 @@ jobs:
           file: Dockerfile
           target: sysext
           build-args: |
-            HADRON_VERSION=${{ inputs.hadron_version }}
-            NVIDIA_VERSION=${{ inputs.nvidia_version }}
+            HADRON_VERSION=${{ env.HADRON_VERSION }}
+            NVIDIA_VERSION=${{ env.NVIDIA_VERSION }}
             JOBS=4
             TARGETARCH=amd64
             KERNEL_ARCH=x86_64
